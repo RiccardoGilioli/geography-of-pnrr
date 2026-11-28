@@ -1,0 +1,13 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+# Quarto / knitr cache
+*_cache/
+.quarto/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
