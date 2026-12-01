@@ -240,7 +240,7 @@ PC_prov2_nuts1 %>%
 # theme_set(theme_minimal(base_size = 25, base_family = "Roboto"))
 # showtext_auto(enable = TRUE)
 
-# ggsave("plots/map incidence prova.png", dpi=600, height = 15, width = 15, units = "cm")
+# ggsave("plots/map-funding-vs-gdp.png", dpi=600, height = 15, width = 15, units = "cm")
 # 
 # # continous scale
 # ggplot()+
@@ -477,7 +477,7 @@ showtext_auto(enable = TRUE)
 
 showtext.opts(dpi=600)
 
-ggsave("plots/map w ann 2.png", width = 10, height = 12,units = "cm", dpi = 600)
+ggsave("plots/map-funding-per-capita.png", width = 10, height = 12,units = "cm", dpi = 600)
 
 
 ### Map provinces: barplot outliers ####
@@ -536,7 +536,7 @@ ggplot()+
        subtitle = "")
 
 
-ggsave("plots/bar plot outliers.png", dpi = 600, height = 16, width = 17, units = "cm")
+ggsave("plots/top-funded-provinces.png", dpi = 600, height = 16, width = 17, units = "cm")
 
 
 

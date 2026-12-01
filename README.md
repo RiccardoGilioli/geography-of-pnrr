@@ -2,7 +2,7 @@
 
 How are the funds of Italy's National Recovery and Resilience Plan (PNRR) distributed across provinces and macro-regions, and how does the distribution relate to local economic conditions?
 
-Final project for the course *Data, Information and Society* (Ca' Foscari International College, 2024). The written article is in [`Article-The geography of PNRR.pdf`](Article-The%20geography%20of%20PNRR.pdf).
+Final project for the course *Data, Information and Society* (Ca' Foscari International College, 2024). The written article is in [`article-geography-of-pnrr.pdf`](article-geography-of-pnrr.pdf).
 
 ## Summary
 
@@ -13,19 +13,19 @@ Final project for the course *Data, Information and Society* (Ca' Foscari Intern
 ## Repository structure
 
 ```
-├── Article-The geography of PNRR.pdf
+├── article-geography-of-pnrr.pdf
 ├── code/
-│   ├── per missioni e componeneti 1.R   # main analysis: missions, components, per-capita funding
+│   ├── analysis_missions_components.R   # main analysis: missions, components, per-capita funding
 │   ├── map.R                            # choropleth maps by province/region
-│   ├── innovation index.R               # correlation with the Regional Innovation Scoreboard
-│   └── Script 1-old-patents etc.R       # earlier exploratory script (patents)
+│   ├── innovation_index.R               # correlation with the Regional Innovation Scoreboard
+│   └── exploration_patents.R            # earlier exploratory script (patents)
 ├── data/
 │   ├── merged dataset right encoding.csv.gz   # PNRR project-level data (gzipped)
 │   ├── merged dataset Sardegna fixed.csv.gz   # same, with Sardinian provinces harmonised
 │   ├── *.shp / *.dbf / *.shx / *.prj          # ISTAT administrative boundaries (2021)
 │   └── ...                                    # GDP, unemployment, population, health, patents
 ├── plots/                                     # figures, incl. an interactive HTML map
-└── DIS 2 final project.Rproj
+└── geography-of-pnrr.Rproj
 ```
 
 > The two project-level datasets (about 185 MB each as CSV) are stored gzip-compressed to stay under GitHub's file size limit. `read.csv()` reads `.csv.gz` files directly, so nothing needs to be unzipped by hand.
@@ -39,7 +39,7 @@ Final project for the course *Data, Information and Society* (Ca' Foscari Intern
 
 ## Reproducing the analysis
 
-1. Open `DIS 2 final project.Rproj` in RStudio (paths use `here()`).
+1. Open `geography-of-pnrr.Rproj` in RStudio (paths use `here()`).
 2. Install the packages:
    ```r
    install.packages(c("here", "tidyverse", "data.table", "plotly", "DT", "gghighlight",
@@ -47,7 +47,7 @@ Final project for the course *Data, Information and Society* (Ca' Foscari Intern
                       "readxl", "scales", "ggcharts", "devtools"))
    devtools::install_github("yutannihilation/ggsflabel")
    ```
-3. Run `code/per missioni e componeneti 1.R`, then `code/map.R`.
+3. Run `code/analysis_missions_components.R`, then `code/map.R`.
 
 ## Author
 
